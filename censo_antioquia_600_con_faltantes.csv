@@ -1,0 +1,601 @@
+numero_registro,edad,estrato,cantidad_hijos,ciudad,genero,raza
+R0001,43.0,,,,Masculino,Rom
+R0002,,1.0,4.0,Bello,,Afrocolombianos
+R0003,59.0,6.0,0.0,La Ceja,Femenino,
+R0004,,1.0,7.0,Apartadó,Prefiere no decir,Indígenas
+R0005,63.0,4.0,2.0,Copacabana,Otro,Afrocolombianos
+R0006,,3.0,6.0,Rionegro,Prefiere no decir,Indígenas
+R0007,49.0,5.0,5.0,Apartadó,Prefiere no decir,Indígenas
+R0008,25.0,,2.0,Envigado,Femenino,Afrocolombianos
+R0009,40.0,6.0,3.0,Medellín,Otro,Raizales
+R0010,55.0,3.0,5.0,Medellín,No binario,Rom
+R0011,17.0,1.0,0.0,Caucasia,Prefiere no decir,Afrocolombianos
+R0012,9.0,2.0,3.0,Medellín,Prefiere no decir,Rom
+R0013,,4.0,5.0,Apartadó,Otro,Indígenas
+R0014,32.0,1.0,4.0,La Ceja,Femenino,Indígenas
+R0015,1.0,5.0,,Envigado,Femenino,Afrocolombianos
+R0016,26.0,3.0,,Turbo,No binario,
+R0017,61.0,3.0,,Rionegro,,Rom
+R0018,49.0,3.0,1.0,Copacabana,Femenino,Rom
+R0019,50.0,5.0,1.0,,Prefiere no decir,Rom
+R0020,,,3.0,Itagüí,Prefiere no decir,Raizales
+R0021,21.0,,9.0,,No binario,Raizales
+R0022,,5.0,10.0,Itagüí,Prefiere no decir,Rom
+R0023,0.0,6.0,4.0,Rionegro,,Afrocolombianos
+R0024,32.0,1.0,2.0,Copacabana,Prefiere no decir,Rom
+R0025,43.0,6.0,,Rionegro,Prefiere no decir,Rom
+R0026,7.0,3.0,6.0,Medellín,Prefiere no decir,Raizales
+R0027,0.0,6.0,2.0,Apartadó,,
+R0028,39.0,1.0,1.0,Itagüí,No binario,Indígenas
+R0029,54.0,6.0,1.0,La Ceja,Otro,Raizales
+R0030,39.0,6.0,10.0,Envigado,No binario,Indígenas
+R0031,61.0,1.0,10.0,Turbo,Prefiere no decir,
+R0032,19.0,4.0,10.0,Bello,,Rom
+R0033,34.0,6.0,8.0,,Femenino,Afrocolombianos
+R0034,3.0,1.0,8.0,Rionegro,No binario,Raizales
+R0035,26.0,6.0,0.0,Bello,Otro,Afrocolombianos
+R0036,,6.0,5.0,Bello,Otro,Raizales
+R0037,66.0,2.0,0.0,La Ceja,Prefiere no decir,Indígenas
+R0038,58.0,6.0,,Medellín,Femenino,Raizales
+R0039,16.0,5.0,0.0,Copacabana,Otro,Rom
+R0040,32.0,4.0,10.0,La Ceja,Masculino,Indígenas
+R0041,48.0,5.0,3.0,La Ceja,Femenino,Raizales
+R0042,70.0,5.0,2.0,La Ceja,,Rom
+R0043,2.0,4.0,,Rionegro,Femenino,Indígenas
+R0044,0.0,6.0,10.0,La Ceja,Masculino,Raizales
+R0045,6.0,2.0,1.0,Rionegro,,Raizales
+R0046,30.0,2.0,8.0,La Ceja,Prefiere no decir,Indígenas
+R0047,,6.0,7.0,Rionegro,Prefiere no decir,Rom
+R0048,15.0,4.0,6.0,Turbo,Masculino,
+R0049,67.0,6.0,9.0,Rionegro,Prefiere no decir,
+R0050,61.0,2.0,10.0,Apartadó,Masculino,Indígenas
+R0051,,3.0,10.0,,Prefiere no decir,
+R0052,70.0,2.0,,La Ceja,Prefiere no decir,Rom
+R0053,26.0,5.0,9.0,Itagüí,Otro,Rom
+R0054,16.0,6.0,,Itagüí,Prefiere no decir,Rom
+R0055,47.0,6.0,2.0,Itagüí,No binario,Afrocolombianos
+R0056,60.0,4.0,7.0,Bello,Otro,
+R0057,48.0,1.0,8.0,Caucasia,No binario,Rom
+R0058,55.0,5.0,2.0,Itagüí,Masculino,Rom
+R0059,12.0,5.0,0.0,Medellín,Prefiere no decir,Rom
+R0060,4.0,5.0,10.0,Turbo,Femenino,Raizales
+R0061,33.0,4.0,9.0,Itagüí,Prefiere no decir,Raizales
+R0062,,4.0,8.0,Envigado,Masculino,
+R0063,40.0,2.0,5.0,Envigado,Otro,Afrocolombianos
+R0064,69.0,6.0,1.0,Apartadó,No binario,Rom
+R0065,29.0,3.0,2.0,Copacabana,,Rom
+R0066,19.0,,4.0,Envigado,Otro,Rom
+R0067,16.0,2.0,10.0,Rionegro,No binario,Raizales
+R0068,8.0,5.0,10.0,Bello,Femenino,Raizales
+R0069,,,1.0,,Otro,
+R0070,59.0,5.0,,Bello,Prefiere no decir,Raizales
+R0071,17.0,4.0,,Turbo,Prefiere no decir,Raizales
+R0072,41.0,1.0,6.0,Medellín,Prefiere no decir,Afrocolombianos
+R0073,53.0,6.0,5.0,Rionegro,Masculino,Rom
+R0074,12.0,1.0,6.0,,Masculino,Afrocolombianos
+R0075,57.0,3.0,8.0,Itagüí,Femenino,Afrocolombianos
+R0076,12.0,6.0,8.0,Bello,No binario,Afrocolombianos
+R0077,15.0,6.0,10.0,Caucasia,Otro,Raizales
+R0078,,5.0,10.0,Apartadó,Prefiere no decir,Rom
+R0079,41.0,6.0,7.0,Apartadó,Femenino,Afrocolombianos
+R0080,35.0,6.0,,Envigado,Masculino,Indígenas
+R0081,62.0,1.0,8.0,Copacabana,,Afrocolombianos
+R0082,33.0,,3.0,Turbo,Masculino,Indígenas
+R0083,2.0,5.0,0.0,,Femenino,Afrocolombianos
+R0084,,4.0,5.0,Turbo,Otro,Rom
+R0085,,6.0,8.0,La Ceja,Prefiere no decir,Raizales
+R0086,43.0,3.0,0.0,Itagüí,,Indígenas
+R0087,14.0,1.0,4.0,Medellín,Masculino,Raizales
+R0088,6.0,5.0,10.0,La Ceja,Masculino,Indígenas
+R0089,2.0,,6.0,La Ceja,No binario,Raizales
+R0090,49.0,1.0,2.0,Bello,,Rom
+R0091,48.0,2.0,8.0,Copacabana,Masculino,Indígenas
+R0092,,1.0,3.0,Medellín,No binario,Raizales
+R0093,28.0,1.0,9.0,Medellín,No binario,Raizales
+R0094,,2.0,4.0,La Ceja,Femenino,Afrocolombianos
+R0095,,1.0,5.0,Itagüí,Masculino,Rom
+R0096,,3.0,5.0,Medellín,Otro,Afrocolombianos
+R0097,56.0,,0.0,Caucasia,Masculino,Afrocolombianos
+R0098,,3.0,,La Ceja,No binario,Indígenas
+R0099,,1.0,8.0,Apartadó,Femenino,
+R0100,39.0,4.0,,Caucasia,Prefiere no decir,Raizales
+R0101,55.0,1.0,3.0,Turbo,Masculino,Afrocolombianos
+R0102,,1.0,6.0,Rionegro,,
+R0103,25.0,6.0,0.0,Caucasia,Prefiere no decir,Afrocolombianos
+R0104,27.0,5.0,,Medellín,Masculino,Raizales
+R0105,59.0,3.0,6.0,Caucasia,Masculino,Afrocolombianos
+R0106,27.0,,8.0,Turbo,Otro,Raizales
+R0107,48.0,4.0,0.0,Itagüí,No binario,Rom
+R0108,12.0,1.0,5.0,Medellín,No binario,Indígenas
+R0109,47.0,3.0,0.0,Medellín,Otro,Rom
+R0110,35.0,4.0,2.0,Rionegro,Otro,
+R0111,30.0,2.0,0.0,Envigado,Prefiere no decir,Raizales
+R0112,55.0,1.0,8.0,Apartadó,No binario,Rom
+R0113,,3.0,2.0,Apartadó,No binario,Afrocolombianos
+R0114,29.0,3.0,,,,Afrocolombianos
+R0115,41.0,4.0,7.0,Turbo,Prefiere no decir,Afrocolombianos
+R0116,65.0,6.0,3.0,Caucasia,Femenino,Rom
+R0117,38.0,5.0,1.0,,Prefiere no decir,Raizales
+R0118,26.0,6.0,0.0,Envigado,No binario,Raizales
+R0119,46.0,,0.0,Itagüí,Prefiere no decir,Rom
+R0120,39.0,4.0,1.0,Apartadó,Otro,Rom
+R0121,48.0,3.0,8.0,Medellín,Otro,Rom
+R0122,39.0,2.0,5.0,Rionegro,Masculino,Raizales
+R0123,9.0,4.0,8.0,La Ceja,Otro,
+R0124,6.0,,8.0,Envigado,Otro,Indígenas
+R0125,59.0,1.0,0.0,Turbo,No binario,Indígenas
+R0126,16.0,5.0,10.0,Bello,,Rom
+R0127,39.0,2.0,5.0,Copacabana,Prefiere no decir,Rom
+R0128,69.0,4.0,7.0,,Prefiere no decir,Indígenas
+R0129,48.0,1.0,9.0,Caucasia,Masculino,Afrocolombianos
+R0130,46.0,1.0,9.0,Itagüí,Prefiere no decir,
+R0131,67.0,4.0,9.0,,No binario,Raizales
+R0132,52.0,4.0,6.0,Caucasia,Otro,Indígenas
+R0133,21.0,2.0,4.0,Caucasia,Masculino,Rom
+R0134,23.0,5.0,2.0,Medellín,Prefiere no decir,Rom
+R0135,34.0,1.0,0.0,Rionegro,Otro,Afrocolombianos
+R0136,40.0,1.0,6.0,Turbo,Prefiere no decir,Rom
+R0137,61.0,2.0,2.0,Envigado,No binario,Afrocolombianos
+R0138,8.0,4.0,5.0,Bello,Prefiere no decir,Raizales
+R0139,41.0,5.0,9.0,Envigado,Otro,Raizales
+R0140,38.0,2.0,0.0,Rionegro,,
+R0141,,3.0,5.0,Copacabana,Prefiere no decir,Indígenas
+R0142,3.0,3.0,6.0,Rionegro,Femenino,Indígenas
+R0143,26.0,3.0,8.0,Rionegro,Otro,Indígenas
+R0144,26.0,6.0,9.0,Rionegro,No binario,Afrocolombianos
+R0145,13.0,3.0,9.0,Envigado,Femenino,Raizales
+R0146,56.0,6.0,,,Prefiere no decir,Raizales
+R0147,3.0,4.0,1.0,Itagüí,Femenino,Raizales
+R0148,,3.0,7.0,Bello,,Raizales
+R0149,14.0,6.0,7.0,Caucasia,Otro,Raizales
+R0150,0.0,6.0,7.0,Turbo,No binario,Rom
+R0151,40.0,4.0,7.0,Caucasia,Masculino,Afrocolombianos
+R0152,3.0,3.0,7.0,Envigado,Otro,Indígenas
+R0153,,,3.0,Caucasia,No binario,Afrocolombianos
+R0154,18.0,4.0,3.0,Itagüí,Masculino,Rom
+R0155,48.0,2.0,10.0,Copacabana,Prefiere no decir,
+R0156,24.0,6.0,1.0,Apartadó,Prefiere no decir,Indígenas
+R0157,0.0,,0.0,Caucasia,Otro,Rom
+R0158,45.0,3.0,4.0,Medellín,Masculino,Raizales
+R0159,,6.0,3.0,Rionegro,Femenino,Raizales
+R0160,1.0,4.0,6.0,Turbo,,Indígenas
+R0161,34.0,2.0,4.0,Copacabana,Femenino,Raizales
+R0162,49.0,4.0,3.0,La Ceja,Masculino,Raizales
+R0163,42.0,6.0,7.0,Caucasia,No binario,Indígenas
+R0164,,4.0,3.0,,Femenino,Indígenas
+R0165,35.0,2.0,6.0,Apartadó,Otro,Indígenas
+R0166,9.0,3.0,5.0,Envigado,Masculino,Indígenas
+R0167,55.0,6.0,3.0,Itagüí,,Rom
+R0168,0.0,4.0,1.0,Bello,Femenino,Raizales
+R0169,29.0,6.0,5.0,Bello,Femenino,Afrocolombianos
+R0170,24.0,1.0,7.0,Turbo,Otro,
+R0171,69.0,1.0,10.0,Apartadó,Femenino,Raizales
+R0172,4.0,4.0,5.0,Envigado,Prefiere no decir,Afrocolombianos
+R0173,69.0,3.0,2.0,Apartadó,,Afrocolombianos
+R0174,,2.0,3.0,Bello,No binario,
+R0175,5.0,3.0,7.0,La Ceja,Otro,Indígenas
+R0176,0.0,3.0,9.0,Apartadó,Masculino,Rom
+R0177,15.0,6.0,0.0,,Prefiere no decir,Raizales
+R0178,42.0,4.0,5.0,Copacabana,Otro,Raizales
+R0179,32.0,1.0,7.0,La Ceja,Otro,Indígenas
+R0180,43.0,5.0,6.0,Turbo,Prefiere no decir,Rom
+R0181,34.0,3.0,5.0,Itagüí,Otro,Rom
+R0182,41.0,,3.0,Caucasia,Prefiere no decir,Raizales
+R0183,54.0,6.0,7.0,Envigado,,Afrocolombianos
+R0184,70.0,,0.0,Envigado,Femenino,
+R0185,37.0,2.0,6.0,Turbo,Otro,
+R0186,23.0,,0.0,Bello,Femenino,Afrocolombianos
+R0187,0.0,1.0,5.0,Turbo,,Rom
+R0188,,4.0,7.0,Turbo,No binario,Raizales
+R0189,43.0,5.0,9.0,La Ceja,Masculino,Afrocolombianos
+R0190,12.0,5.0,2.0,,Femenino,Afrocolombianos
+R0191,61.0,3.0,,La Ceja,Masculino,Indígenas
+R0192,57.0,4.0,2.0,Medellín,No binario,Afrocolombianos
+R0193,10.0,1.0,3.0,Bello,Prefiere no decir,Afrocolombianos
+R0194,12.0,1.0,,,Masculino,Afrocolombianos
+R0195,0.0,6.0,5.0,Rionegro,,Afrocolombianos
+R0196,45.0,3.0,9.0,Caucasia,Otro,Afrocolombianos
+R0197,13.0,4.0,,Caucasia,Prefiere no decir,
+R0198,,1.0,4.0,Turbo,No binario,Afrocolombianos
+R0199,59.0,5.0,5.0,Turbo,Femenino,Indígenas
+R0200,,3.0,4.0,Envigado,Prefiere no decir,Afrocolombianos
+R0201,61.0,1.0,6.0,,Prefiere no decir,Raizales
+R0202,11.0,3.0,9.0,,No binario,Afrocolombianos
+R0203,56.0,5.0,0.0,,Otro,Indígenas
+R0204,45.0,6.0,6.0,Itagüí,Masculino,Afrocolombianos
+R0205,36.0,4.0,0.0,La Ceja,Prefiere no decir,Rom
+R0206,68.0,5.0,8.0,Medellín,Femenino,Rom
+R0207,20.0,3.0,6.0,,,Raizales
+R0208,7.0,4.0,5.0,,Otro,Rom
+R0209,48.0,1.0,6.0,,Prefiere no decir,Afrocolombianos
+R0210,34.0,,2.0,La Ceja,Femenino,Afrocolombianos
+R0211,24.0,1.0,6.0,Turbo,Femenino,Afrocolombianos
+R0212,51.0,6.0,5.0,Medellín,Prefiere no decir,Indígenas
+R0213,51.0,,5.0,Bello,No binario,Indígenas
+R0214,64.0,5.0,9.0,La Ceja,No binario,Afrocolombianos
+R0215,28.0,3.0,5.0,Rionegro,Masculino,Afrocolombianos
+R0216,61.0,1.0,5.0,Caucasia,No binario,Indígenas
+R0217,14.0,1.0,,,Femenino,Afrocolombianos
+R0218,65.0,1.0,2.0,Apartadó,,Rom
+R0219,44.0,2.0,9.0,Apartadó,Prefiere no decir,Indígenas
+R0220,4.0,5.0,2.0,Rionegro,Otro,Raizales
+R0221,54.0,5.0,8.0,Caucasia,Masculino,Afrocolombianos
+R0222,,1.0,10.0,Apartadó,Otro,Raizales
+R0223,20.0,5.0,8.0,Itagüí,Femenino,Afrocolombianos
+R0224,36.0,3.0,1.0,Rionegro,Masculino,Raizales
+R0225,19.0,4.0,5.0,Itagüí,Masculino,Raizales
+R0226,,2.0,6.0,La Ceja,,Rom
+R0227,22.0,5.0,4.0,Bello,Prefiere no decir,Afrocolombianos
+R0228,,3.0,8.0,La Ceja,Masculino,Indígenas
+R0229,49.0,5.0,2.0,Bello,,Raizales
+R0230,17.0,,4.0,Caucasia,Masculino,Afrocolombianos
+R0231,59.0,5.0,5.0,Copacabana,Masculino,Indígenas
+R0232,55.0,6.0,10.0,Apartadó,Prefiere no decir,Raizales
+R0233,38.0,3.0,4.0,,No binario,Raizales
+R0234,,6.0,1.0,Turbo,Femenino,Indígenas
+R0235,55.0,5.0,3.0,Caucasia,Femenino,Indígenas
+R0236,1.0,2.0,,Itagüí,Prefiere no decir,Indígenas
+R0237,13.0,6.0,2.0,,No binario,Rom
+R0238,3.0,4.0,4.0,Copacabana,Prefiere no decir,Rom
+R0239,6.0,2.0,6.0,Turbo,Prefiere no decir,Raizales
+R0240,39.0,5.0,9.0,Apartadó,Otro,Afrocolombianos
+R0241,8.0,1.0,6.0,Bello,Masculino,Indígenas
+R0242,19.0,4.0,7.0,Bello,Otro,Indígenas
+R0243,38.0,3.0,,Copacabana,No binario,
+R0244,56.0,6.0,9.0,Envigado,Masculino,Rom
+R0245,5.0,6.0,6.0,Caucasia,Masculino,Raizales
+R0246,,3.0,,Bello,Prefiere no decir,Indígenas
+R0247,8.0,,5.0,Rionegro,Prefiere no decir,Afrocolombianos
+R0248,28.0,1.0,3.0,Caucasia,Femenino,Rom
+R0249,50.0,5.0,10.0,Copacabana,Femenino,Afrocolombianos
+R0250,62.0,2.0,7.0,Envigado,Prefiere no decir,Indígenas
+R0251,35.0,5.0,5.0,Apartadó,Otro,
+R0252,40.0,1.0,1.0,Bello,Masculino,Raizales
+R0253,65.0,,7.0,Rionegro,Prefiere no decir,Rom
+R0254,34.0,2.0,5.0,Caucasia,Prefiere no decir,
+R0255,3.0,6.0,2.0,Caucasia,No binario,Indígenas
+R0256,20.0,5.0,10.0,,Otro,Raizales
+R0257,64.0,4.0,5.0,Medellín,Otro,Raizales
+R0258,57.0,6.0,6.0,Itagüí,Masculino,Afrocolombianos
+R0259,,5.0,9.0,La Ceja,Prefiere no decir,Afrocolombianos
+R0260,2.0,4.0,9.0,Turbo,No binario,Indígenas
+R0261,48.0,1.0,0.0,Bello,No binario,Raizales
+R0262,20.0,3.0,,Bello,Femenino,Rom
+R0263,19.0,6.0,,La Ceja,Otro,Indígenas
+R0264,29.0,1.0,3.0,Caucasia,Masculino,Afrocolombianos
+R0265,58.0,,,Medellín,No binario,Raizales
+R0266,15.0,6.0,7.0,,,Afrocolombianos
+R0267,14.0,3.0,4.0,Rionegro,Masculino,Indígenas
+R0268,18.0,6.0,2.0,Caucasia,Otro,Indígenas
+R0269,44.0,1.0,5.0,Itagüí,Prefiere no decir,Rom
+R0270,3.0,,6.0,Apartadó,No binario,Rom
+R0271,5.0,2.0,9.0,Medellín,Masculino,Rom
+R0272,11.0,1.0,7.0,Copacabana,Otro,Raizales
+R0273,58.0,5.0,10.0,La Ceja,,Indígenas
+R0274,58.0,,4.0,Apartadó,Femenino,Rom
+R0275,63.0,2.0,9.0,Apartadó,Prefiere no decir,Indígenas
+R0276,62.0,5.0,9.0,Turbo,Prefiere no decir,Rom
+R0277,53.0,2.0,3.0,Apartadó,Femenino,Afrocolombianos
+R0278,,1.0,5.0,Caucasia,Otro,Afrocolombianos
+R0279,64.0,2.0,1.0,Bello,Otro,Afrocolombianos
+R0280,20.0,4.0,6.0,Copacabana,No binario,Raizales
+R0281,38.0,,8.0,Copacabana,Prefiere no decir,Indígenas
+R0282,29.0,1.0,3.0,Bello,Otro,Raizales
+R0283,10.0,4.0,1.0,Rionegro,Masculino,
+R0284,33.0,,1.0,La Ceja,Femenino,Rom
+R0285,53.0,6.0,2.0,La Ceja,Otro,Rom
+R0286,36.0,1.0,0.0,Copacabana,Masculino,Afrocolombianos
+R0287,30.0,3.0,8.0,Medellín,Prefiere no decir,Afrocolombianos
+R0288,15.0,,7.0,La Ceja,Masculino,Indígenas
+R0289,18.0,3.0,,La Ceja,,
+R0290,2.0,6.0,0.0,Apartadó,Otro,Indígenas
+R0291,68.0,4.0,6.0,Rionegro,Otro,Afrocolombianos
+R0292,19.0,,1.0,Caucasia,No binario,
+R0293,17.0,1.0,2.0,Caucasia,Prefiere no decir,
+R0294,4.0,6.0,8.0,Envigado,No binario,Rom
+R0295,17.0,2.0,9.0,Medellín,Masculino,Raizales
+R0296,21.0,3.0,1.0,,,Raizales
+R0297,69.0,,10.0,Turbo,No binario,
+R0298,2.0,5.0,,Turbo,Prefiere no decir,Raizales
+R0299,22.0,2.0,5.0,Rionegro,Femenino,Indígenas
+R0300,54.0,1.0,3.0,Bello,No binario,Raizales
+R0301,65.0,2.0,3.0,Itagüí,Prefiere no decir,Indígenas
+R0302,44.0,2.0,0.0,Itagüí,Prefiere no decir,Rom
+R0303,64.0,,7.0,Turbo,Femenino,Afrocolombianos
+R0304,60.0,,,,,Indígenas
+R0305,18.0,1.0,5.0,,No binario,Afrocolombianos
+R0306,30.0,3.0,3.0,Bello,,Afrocolombianos
+R0307,37.0,5.0,10.0,Apartadó,,Afrocolombianos
+R0308,15.0,4.0,6.0,Caucasia,No binario,Rom
+R0309,67.0,2.0,9.0,Caucasia,Otro,Raizales
+R0310,22.0,2.0,8.0,Copacabana,No binario,Rom
+R0311,40.0,1.0,1.0,Envigado,,Rom
+R0312,33.0,,,Rionegro,Otro,Indígenas
+R0313,28.0,4.0,7.0,,Femenino,Afrocolombianos
+R0314,11.0,5.0,,Envigado,Prefiere no decir,Indígenas
+R0315,12.0,5.0,,La Ceja,Otro,Raizales
+R0316,27.0,3.0,0.0,Medellín,Prefiere no decir,Raizales
+R0317,5.0,5.0,8.0,Rionegro,Masculino,Rom
+R0318,6.0,1.0,2.0,Caucasia,No binario,Raizales
+R0319,6.0,3.0,4.0,Itagüí,Prefiere no decir,Indígenas
+R0320,3.0,4.0,1.0,Apartadó,Otro,Raizales
+R0321,59.0,3.0,3.0,La Ceja,Femenino,Afrocolombianos
+R0322,11.0,5.0,9.0,Envigado,Femenino,Raizales
+R0323,36.0,1.0,7.0,Copacabana,Prefiere no decir,Raizales
+R0324,58.0,4.0,7.0,Envigado,Masculino,Indígenas
+R0325,11.0,2.0,1.0,Itagüí,Prefiere no decir,Afrocolombianos
+R0326,,,0.0,La Ceja,,Rom
+R0327,43.0,3.0,7.0,Apartadó,No binario,Rom
+R0328,50.0,2.0,7.0,Itagüí,Femenino,Raizales
+R0329,67.0,1.0,2.0,Envigado,,Raizales
+R0330,39.0,3.0,7.0,Medellín,Femenino,Raizales
+R0331,,6.0,9.0,Medellín,Femenino,Raizales
+R0332,68.0,2.0,0.0,Copacabana,Femenino,
+R0333,16.0,5.0,9.0,Apartadó,Prefiere no decir,Indígenas
+R0334,,6.0,6.0,,Femenino,Raizales
+R0335,11.0,,10.0,Apartadó,Masculino,Afrocolombianos
+R0336,23.0,4.0,6.0,Itagüí,Otro,Indígenas
+R0337,9.0,3.0,4.0,Envigado,No binario,
+R0338,,6.0,4.0,Caucasia,Femenino,Raizales
+R0339,32.0,6.0,7.0,Medellín,Masculino,Indígenas
+R0340,30.0,1.0,8.0,Turbo,Femenino,Raizales
+R0341,1.0,5.0,10.0,Copacabana,Masculino,
+R0342,35.0,2.0,4.0,La Ceja,,Indígenas
+R0343,,2.0,3.0,Caucasia,Masculino,Rom
+R0344,,6.0,,La Ceja,Masculino,Afrocolombianos
+R0345,10.0,,8.0,Itagüí,Femenino,Rom
+R0346,3.0,6.0,7.0,Copacabana,Prefiere no decir,Indígenas
+R0347,69.0,6.0,10.0,Caucasia,No binario,
+R0348,27.0,,,Turbo,Otro,Raizales
+R0349,17.0,,,Itagüí,Otro,Afrocolombianos
+R0350,,1.0,1.0,Itagüí,No binario,Indígenas
+R0351,9.0,6.0,0.0,Turbo,Femenino,Rom
+R0352,53.0,3.0,7.0,Copacabana,No binario,Raizales
+R0353,49.0,1.0,,,Otro,Rom
+R0354,63.0,3.0,8.0,Turbo,No binario,Raizales
+R0355,41.0,3.0,0.0,Copacabana,Masculino,Raizales
+R0356,41.0,4.0,8.0,Copacabana,Otro,Afrocolombianos
+R0357,4.0,1.0,,Caucasia,Masculino,Raizales
+R0358,62.0,2.0,5.0,Turbo,Femenino,Rom
+R0359,20.0,3.0,0.0,La Ceja,No binario,Indígenas
+R0360,49.0,6.0,9.0,Apartadó,,Indígenas
+R0361,59.0,5.0,8.0,Rionegro,Femenino,Indígenas
+R0362,35.0,6.0,4.0,Itagüí,Prefiere no decir,Indígenas
+R0363,13.0,6.0,5.0,Envigado,No binario,Rom
+R0364,56.0,4.0,7.0,,Otro,Indígenas
+R0365,25.0,1.0,7.0,Turbo,No binario,Indígenas
+R0366,12.0,3.0,1.0,La Ceja,Otro,Indígenas
+R0367,49.0,5.0,0.0,Envigado,,Rom
+R0368,8.0,6.0,8.0,,Prefiere no decir,
+R0369,7.0,4.0,3.0,,Otro,Rom
+R0370,42.0,5.0,1.0,Copacabana,Otro,Afrocolombianos
+R0371,69.0,,0.0,Bello,Otro,Raizales
+R0372,36.0,5.0,7.0,,Femenino,Rom
+R0373,27.0,2.0,2.0,Envigado,Masculino,Rom
+R0374,,2.0,1.0,Caucasia,,Indígenas
+R0375,20.0,1.0,10.0,Envigado,No binario,
+R0376,15.0,1.0,10.0,Itagüí,,Raizales
+R0377,28.0,2.0,10.0,,Otro,Raizales
+R0378,34.0,6.0,0.0,Envigado,No binario,Raizales
+R0379,24.0,3.0,0.0,Envigado,Otro,Afrocolombianos
+R0380,11.0,,1.0,Rionegro,,Rom
+R0381,38.0,6.0,,Bello,Femenino,Raizales
+R0382,35.0,5.0,,Copacabana,Otro,Indígenas
+R0383,29.0,6.0,4.0,Apartadó,Femenino,Rom
+R0384,5.0,6.0,10.0,Apartadó,Otro,Rom
+R0385,21.0,4.0,2.0,Turbo,Femenino,Indígenas
+R0386,31.0,5.0,6.0,Turbo,Femenino,Raizales
+R0387,0.0,2.0,9.0,Rionegro,Prefiere no decir,Indígenas
+R0388,59.0,5.0,1.0,Caucasia,No binario,Rom
+R0389,35.0,4.0,2.0,Apartadó,Prefiere no decir,Rom
+R0390,2.0,4.0,7.0,Bello,Prefiere no decir,Rom
+R0391,9.0,,1.0,Turbo,Otro,Indígenas
+R0392,38.0,1.0,9.0,Copacabana,No binario,Rom
+R0393,15.0,4.0,2.0,Bello,Prefiere no decir,Rom
+R0394,54.0,5.0,5.0,Apartadó,No binario,Rom
+R0395,9.0,6.0,0.0,Envigado,Prefiere no decir,Rom
+R0396,46.0,3.0,4.0,Turbo,Otro,Afrocolombianos
+R0397,18.0,4.0,6.0,Turbo,No binario,Indígenas
+R0398,,2.0,9.0,Bello,No binario,
+R0399,4.0,2.0,0.0,Caucasia,Femenino,Raizales
+R0400,67.0,6.0,6.0,Itagüí,Masculino,Rom
+R0401,14.0,1.0,0.0,La Ceja,Prefiere no decir,Indígenas
+R0402,21.0,3.0,8.0,,No binario,
+R0403,48.0,3.0,,La Ceja,Prefiere no decir,
+R0404,50.0,5.0,10.0,Medellín,,Afrocolombianos
+R0405,9.0,2.0,3.0,Envigado,Otro,Afrocolombianos
+R0406,22.0,3.0,6.0,Apartadó,Prefiere no decir,Raizales
+R0407,,3.0,4.0,Itagüí,Otro,Raizales
+R0408,25.0,3.0,1.0,La Ceja,No binario,
+R0409,59.0,2.0,,Medellín,Femenino,Rom
+R0410,40.0,,6.0,La Ceja,,
+R0411,25.0,5.0,0.0,,Prefiere no decir,Indígenas
+R0412,,3.0,8.0,,No binario,Raizales
+R0413,13.0,,8.0,Rionegro,Otro,Raizales
+R0414,63.0,,3.0,Turbo,Otro,Indígenas
+R0415,24.0,1.0,9.0,Rionegro,No binario,
+R0416,28.0,1.0,,Envigado,Prefiere no decir,
+R0417,,6.0,10.0,Medellín,Prefiere no decir,Afrocolombianos
+R0418,3.0,3.0,,Medellín,,Raizales
+R0419,9.0,3.0,0.0,La Ceja,,Raizales
+R0420,3.0,3.0,2.0,Copacabana,Femenino,Rom
+R0421,15.0,6.0,3.0,Itagüí,Otro,Indígenas
+R0422,54.0,3.0,,Apartadó,Otro,Rom
+R0423,51.0,1.0,0.0,,Femenino,Raizales
+R0424,55.0,2.0,,Medellín,Otro,Rom
+R0425,2.0,6.0,,Envigado,Femenino,Raizales
+R0426,57.0,2.0,2.0,Copacabana,No binario,Raizales
+R0427,59.0,5.0,10.0,Bello,Otro,Raizales
+R0428,65.0,1.0,3.0,Itagüí,No binario,Rom
+R0429,9.0,6.0,9.0,Itagüí,Masculino,Rom
+R0430,28.0,3.0,4.0,Caucasia,Femenino,Rom
+R0431,68.0,1.0,9.0,Medellín,Prefiere no decir,Rom
+R0432,,2.0,0.0,Itagüí,,Rom
+R0433,50.0,3.0,0.0,Copacabana,Otro,
+R0434,14.0,1.0,1.0,La Ceja,No binario,Raizales
+R0435,36.0,4.0,3.0,La Ceja,Otro,Afrocolombianos
+R0436,15.0,1.0,5.0,Turbo,No binario,Indígenas
+R0437,,1.0,3.0,Turbo,Masculino,Indígenas
+R0438,9.0,6.0,,Envigado,Femenino,Raizales
+R0439,0.0,1.0,7.0,Medellín,Prefiere no decir,
+R0440,52.0,2.0,2.0,Rionegro,Masculino,Raizales
+R0441,3.0,4.0,2.0,Rionegro,No binario,Rom
+R0442,53.0,1.0,5.0,Itagüí,Masculino,Afrocolombianos
+R0443,35.0,4.0,,Apartadó,Prefiere no decir,Afrocolombianos
+R0444,23.0,3.0,,Copacabana,Otro,Indígenas
+R0445,63.0,4.0,10.0,La Ceja,Prefiere no decir,Indígenas
+R0446,26.0,,6.0,Turbo,Masculino,Indígenas
+R0447,24.0,2.0,8.0,Rionegro,No binario,Raizales
+R0448,36.0,2.0,5.0,Copacabana,Femenino,Raizales
+R0449,4.0,2.0,5.0,Turbo,Otro,Rom
+R0450,,,7.0,Caucasia,Otro,Raizales
+R0451,7.0,2.0,6.0,,Otro,Indígenas
+R0452,30.0,3.0,10.0,La Ceja,Prefiere no decir,Indígenas
+R0453,48.0,4.0,,,Masculino,Indígenas
+R0454,6.0,6.0,5.0,Caucasia,No binario,Rom
+R0455,30.0,5.0,10.0,,,Afrocolombianos
+R0456,34.0,1.0,6.0,Turbo,No binario,Indígenas
+R0457,51.0,4.0,6.0,Caucasia,,
+R0458,2.0,4.0,1.0,Copacabana,Prefiere no decir,Afrocolombianos
+R0459,41.0,3.0,10.0,Turbo,Femenino,Afrocolombianos
+R0460,41.0,1.0,,Copacabana,Masculino,Rom
+R0461,58.0,2.0,5.0,Medellín,Prefiere no decir,Indígenas
+R0462,49.0,,8.0,La Ceja,No binario,Afrocolombianos
+R0463,49.0,6.0,6.0,Bello,Otro,Rom
+R0464,41.0,,9.0,Rionegro,No binario,Rom
+R0465,51.0,1.0,5.0,Medellín,Otro,Raizales
+R0466,41.0,5.0,5.0,Medellín,Femenino,
+R0467,21.0,2.0,2.0,,Prefiere no decir,Afrocolombianos
+R0468,3.0,2.0,3.0,Turbo,Femenino,Indígenas
+R0469,33.0,6.0,9.0,Medellín,,Rom
+R0470,18.0,4.0,4.0,,Femenino,
+R0471,39.0,2.0,0.0,Copacabana,Masculino,Rom
+R0472,32.0,5.0,4.0,Apartadó,Masculino,Rom
+R0473,30.0,2.0,0.0,Copacabana,No binario,Afrocolombianos
+R0474,48.0,3.0,7.0,Itagüí,Femenino,Afrocolombianos
+R0475,14.0,5.0,8.0,Medellín,Prefiere no decir,Indígenas
+R0476,4.0,3.0,9.0,Rionegro,,Afrocolombianos
+R0477,62.0,5.0,4.0,Caucasia,Femenino,Indígenas
+R0478,25.0,5.0,0.0,Bello,,Raizales
+R0479,40.0,,1.0,Envigado,Masculino,Afrocolombianos
+R0480,2.0,2.0,10.0,Caucasia,Prefiere no decir,Rom
+R0481,25.0,3.0,2.0,Turbo,Femenino,Indígenas
+R0482,64.0,1.0,7.0,Itagüí,Femenino,Afrocolombianos
+R0483,32.0,5.0,6.0,Bello,Femenino,Afrocolombianos
+R0484,8.0,5.0,0.0,Medellín,Masculino,Indígenas
+R0485,64.0,5.0,3.0,Apartadó,,Afrocolombianos
+R0486,4.0,4.0,3.0,Itagüí,Otro,Indígenas
+R0487,65.0,5.0,1.0,Rionegro,Prefiere no decir,Indígenas
+R0488,37.0,5.0,1.0,Envigado,No binario,Afrocolombianos
+R0489,14.0,6.0,7.0,,Femenino,Afrocolombianos
+R0490,39.0,2.0,10.0,Apartadó,No binario,Indígenas
+R0491,37.0,,10.0,Envigado,Masculino,Raizales
+R0492,67.0,,10.0,Turbo,Prefiere no decir,Afrocolombianos
+R0493,30.0,,8.0,,Prefiere no decir,Raizales
+R0494,29.0,2.0,0.0,Caucasia,,Raizales
+R0495,25.0,2.0,0.0,Itagüí,No binario,Raizales
+R0496,32.0,1.0,4.0,Itagüí,Otro,Indígenas
+R0497,10.0,5.0,3.0,Apartadó,Prefiere no decir,
+R0498,61.0,4.0,10.0,,Femenino,Afrocolombianos
+R0499,31.0,5.0,1.0,La Ceja,No binario,Rom
+R0500,14.0,1.0,3.0,Medellín,Masculino,Afrocolombianos
+R0501,4.0,5.0,8.0,Turbo,Otro,Indígenas
+R0502,20.0,5.0,3.0,Copacabana,No binario,Raizales
+R0503,61.0,6.0,4.0,Medellín,Femenino,
+R0504,15.0,2.0,2.0,Itagüí,Otro,Raizales
+R0505,21.0,2.0,4.0,Turbo,Masculino,Rom
+R0506,68.0,1.0,5.0,Bello,No binario,Afrocolombianos
+R0507,34.0,2.0,8.0,,Otro,Afrocolombianos
+R0508,6.0,3.0,3.0,,Otro,Raizales
+R0509,51.0,4.0,0.0,Itagüí,No binario,Raizales
+R0510,8.0,3.0,3.0,Itagüí,Otro,Raizales
+R0511,14.0,6.0,8.0,Envigado,No binario,Afrocolombianos
+R0512,46.0,5.0,8.0,Copacabana,Masculino,Indígenas
+R0513,42.0,2.0,10.0,Apartadó,Masculino,Indígenas
+R0514,7.0,6.0,0.0,La Ceja,,Raizales
+R0515,22.0,6.0,3.0,Envigado,No binario,Afrocolombianos
+R0516,43.0,5.0,8.0,Copacabana,Prefiere no decir,Indígenas
+R0517,4.0,4.0,8.0,Apartadó,No binario,Indígenas
+R0518,27.0,4.0,6.0,Caucasia,No binario,
+R0519,50.0,5.0,,Turbo,Prefiere no decir,Raizales
+R0520,13.0,6.0,8.0,,Masculino,Rom
+R0521,7.0,3.0,4.0,Caucasia,Otro,Rom
+R0522,58.0,2.0,3.0,,Femenino,Afrocolombianos
+R0523,13.0,,10.0,Bello,Masculino,Afrocolombianos
+R0524,19.0,6.0,10.0,Rionegro,Masculino,Rom
+R0525,36.0,2.0,8.0,Turbo,Femenino,Indígenas
+R0526,8.0,1.0,5.0,Caucasia,No binario,Raizales
+R0527,45.0,3.0,5.0,La Ceja,Masculino,Indígenas
+R0528,54.0,6.0,1.0,La Ceja,Otro,Raizales
+R0529,44.0,2.0,6.0,Turbo,Femenino,
+R0530,51.0,2.0,6.0,Envigado,Otro,Rom
+R0531,43.0,3.0,5.0,Caucasia,Prefiere no decir,Rom
+R0532,,1.0,10.0,Turbo,No binario,
+R0533,36.0,6.0,10.0,Caucasia,Masculino,Indígenas
+R0534,13.0,6.0,6.0,Rionegro,Masculino,
+R0535,,6.0,4.0,Caucasia,Prefiere no decir,Rom
+R0536,26.0,4.0,9.0,Apartadó,Femenino,Raizales
+R0537,60.0,6.0,9.0,Envigado,Prefiere no decir,Raizales
+R0538,13.0,,5.0,Bello,Prefiere no decir,Afrocolombianos
+R0539,22.0,5.0,0.0,Bello,Masculino,Indígenas
+R0540,65.0,4.0,8.0,Caucasia,Otro,Indígenas
+R0541,41.0,3.0,10.0,Apartadó,No binario,Raizales
+R0542,58.0,6.0,9.0,Bello,No binario,Afrocolombianos
+R0543,38.0,3.0,2.0,Turbo,Femenino,
+R0544,7.0,3.0,9.0,Turbo,No binario,Raizales
+R0545,9.0,6.0,5.0,Copacabana,Masculino,Afrocolombianos
+R0546,70.0,3.0,7.0,Apartadó,Prefiere no decir,Afrocolombianos
+R0547,31.0,6.0,6.0,,Otro,Indígenas
+R0548,21.0,6.0,7.0,La Ceja,No binario,Afrocolombianos
+R0549,35.0,4.0,6.0,Bello,Prefiere no decir,Rom
+R0550,39.0,6.0,0.0,Bello,,Rom
+R0551,29.0,3.0,,Turbo,Prefiere no decir,Rom
+R0552,26.0,5.0,1.0,Itagüí,Masculino,
+R0553,13.0,3.0,9.0,Turbo,Prefiere no decir,Raizales
+R0554,65.0,2.0,6.0,Medellín,No binario,Afrocolombianos
+R0555,4.0,5.0,2.0,Itagüí,Masculino,Indígenas
+R0556,40.0,4.0,4.0,Medellín,Femenino,Indígenas
+R0557,0.0,5.0,4.0,La Ceja,Prefiere no decir,Afrocolombianos
+R0558,30.0,6.0,2.0,Itagüí,,Indígenas
+R0559,47.0,3.0,2.0,Rionegro,No binario,Indígenas
+R0560,12.0,5.0,6.0,La Ceja,Prefiere no decir,
+R0561,33.0,1.0,,Apartadó,No binario,Afrocolombianos
+R0562,66.0,6.0,10.0,Medellín,No binario,Indígenas
+R0563,69.0,2.0,7.0,Caucasia,No binario,Rom
+R0564,55.0,4.0,,Medellín,Femenino,Afrocolombianos
+R0565,69.0,2.0,2.0,Itagüí,,Rom
+R0566,38.0,3.0,,,Prefiere no decir,Raizales
+R0567,70.0,5.0,6.0,Envigado,Otro,
+R0568,28.0,5.0,7.0,Rionegro,No binario,
+R0569,64.0,2.0,8.0,Apartadó,Otro,Afrocolombianos
+R0570,,5.0,,,No binario,Rom
+R0571,47.0,3.0,10.0,Rionegro,Otro,Rom
+R0572,6.0,6.0,0.0,Bello,Otro,Indígenas
+R0573,,6.0,,Turbo,Masculino,Afrocolombianos
+R0574,21.0,6.0,6.0,Apartadó,Prefiere no decir,Afrocolombianos
+R0575,43.0,4.0,6.0,Copacabana,Otro,Rom
+R0576,21.0,6.0,5.0,Envigado,Otro,Rom
+R0577,,1.0,,La Ceja,Femenino,Afrocolombianos
+R0578,23.0,4.0,0.0,La Ceja,No binario,Afrocolombianos
+R0579,13.0,,3.0,Bello,Femenino,Rom
+R0580,10.0,5.0,2.0,Bello,Otro,Raizales
+R0581,15.0,,2.0,Copacabana,,Rom
+R0582,56.0,4.0,2.0,Bello,Masculino,Indígenas
+R0583,,5.0,9.0,Bello,Prefiere no decir,Indígenas
+R0584,8.0,1.0,10.0,Copacabana,Masculino,Rom
+R0585,43.0,,2.0,Apartadó,Femenino,
+R0586,69.0,6.0,2.0,La Ceja,,Raizales
+R0587,9.0,4.0,4.0,La Ceja,Femenino,Rom
+R0588,39.0,5.0,5.0,La Ceja,Femenino,Raizales
+R0589,6.0,,3.0,Turbo,Femenino,Raizales
+R0590,70.0,5.0,9.0,Medellín,Otro,Afrocolombianos
+R0591,55.0,2.0,3.0,La Ceja,Masculino,Raizales
+R0592,49.0,6.0,4.0,Turbo,Masculino,Rom
+R0593,36.0,3.0,10.0,Medellín,Prefiere no decir,Indígenas
+R0594,9.0,,5.0,La Ceja,No binario,Raizales
+R0595,,3.0,6.0,Bello,Femenino,Afrocolombianos
+R0596,65.0,2.0,8.0,,Prefiere no decir,Indígenas
+R0597,61.0,3.0,4.0,Medellín,Femenino,Afrocolombianos
+R0598,11.0,5.0,4.0,Caucasia,No binario,Indígenas
+R0599,9.0,5.0,7.0,Itagüí,No binario,Afrocolombianos
+R0600,17.0,,7.0,,Otro,Afrocolombianos
